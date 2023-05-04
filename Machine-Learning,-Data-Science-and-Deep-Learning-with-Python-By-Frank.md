@@ -9,12 +9,21 @@ List of ML course [Link](https://github.com/coffeewithdata/Star-GanG/wiki/NextGe
 ## Getting Started 
 
 
-Install anaconda,tensorflow 
+### Install anaconda,tensorflow 
+
+
+brew install --cask anaconda // For mac: anaconda install [more](https://medium.com/ayuth/install-anaconda-on-macos-with-homebrew-c94437d63a37)
+
+You can use conda or pip to install tensorflow, pydotplus
 
 
 `conda install tensorflow`
 
-`OR`
+`conda install pydotplus`
 
 `pip install tensorflow`
+
+***
+
+
 
