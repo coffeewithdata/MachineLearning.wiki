@@ -8,3 +8,13 @@ List of ML course [Link](https://github.com/coffeewithdata/Star-GanG/wiki/NextGe
 
 ## Getting Started 
 
+
+Install anaconda,tensorflow 
+
+
+`conda install tensorflow`
+
+`OR`
+
+`pip install tensorflow`
+
