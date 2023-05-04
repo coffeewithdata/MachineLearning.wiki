@@ -1,4 +1,4 @@
-# Machine Learning, Data Science and Deep Learning with Python By Frank notes 
+# Machine Learning, Data Science and Deep Learning with Python By Frank 
 
 ## Intro :
 
