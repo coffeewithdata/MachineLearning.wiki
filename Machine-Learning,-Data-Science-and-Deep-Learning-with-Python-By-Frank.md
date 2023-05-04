@@ -17,13 +17,13 @@ brew install --cask anaconda // For mac: anaconda install [more](https://medium.
 You can use conda or pip to install tensorflow, pydotplus
 
 
-`conda install tensorflow`
+> `conda install tensorflow`
 
-`conda install pydotplus`
+> `conda install pydotplus`
 
-`pip install tensorflow`
+> `pip install tensorflow`
 
-***
+
 
 
 
