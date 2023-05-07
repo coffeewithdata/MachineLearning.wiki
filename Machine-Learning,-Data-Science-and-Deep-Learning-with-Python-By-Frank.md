@@ -45,9 +45,15 @@ You can use conda or pip to install tensorflow, pydotplus
 
 **Variance and Standard Deviation**
 
-Suppose we have the data set {3, 5, 8, 1} and we want to find the population variance. The mean is given as (3 + 5 + 8 + 1) / 4 = 4.25. Then by using the definition of variance we get [(3 - 4.25)2 + (5 - 4.25)2 + (8 - 4.25)2 + (1 - 4.25)2] / 4 = 6.68. Thus, variance = 6.68.
+  Suppose we have the data set {3, 5, 8, 1} and we want to find the population variance. The mean is given as (3 + 5 + 8 + 1) / 4 = 4.25. Then by using the definition of variance we get [(3 - 4.25)2 + (5 - 4.25)2 + (8 - 4.25)2 + (1 - 4.25)2] / 4 = 6.68. Thus, variance = 6.68.
 
-For [more](https://www.cuemath.com/data/variance/)
+  For [more](https://www.cuemath.com/data/variance/)
+
+  And the _Standard Deviation _is just the square root of Variance.
+
+
+
+
 
 
 
