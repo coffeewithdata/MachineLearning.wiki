@@ -49,7 +49,7 @@ You can use conda or pip to install tensorflow, pydotplus
 
   For [more](https://www.cuemath.com/data/variance/)
 
-  And the _Standard Deviation _is just the square root of Variance.
+  And the _Standard Deviation_ is just the square root of Variance.
 
 
 
