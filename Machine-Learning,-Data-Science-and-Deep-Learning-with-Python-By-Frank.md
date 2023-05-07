@@ -24,6 +24,8 @@ You can use conda or pip to install tensorflow, pydotplus
 > `pip install tensorflow`
 
 
+# Statics and probabilities 
+
 
 
 
