@@ -6,7 +6,7 @@ This repo will have all the information about ML and reference link.
 
 List of ML course [Link](https://github.com/coffeewithdata/Star-GanG/wiki/NextGen-Technology-10Y-timeline#cloud-and-ai )
 
-# Getting Started 
+# 1. Getting Started 
 
 
 ## Install anaconda,tensorflow 
@@ -24,15 +24,15 @@ You can use conda or pip to install tensorflow, pydotplus
 > `pip install tensorflow`
 
 
-# Statics and probabilities 
+# 2. Statics and probabilities 
 
 
 **Types Of Data :**
 1. Numerical
    > Numerical data has two categories: discrete data and continuous data, where the latter is further classified into interval data and ratio data.
 1. Categorical 
-  > Categorical variables represent types of data which may be divided into groups. Examples of categorical variables are race, sex, age group, and educational level. 
-  > There are three types of categorical variables: binary, nominal, and ordinal variables 
+   * Categorical variables represent types of data which may be divided into groups. Examples of categorical variables are race, sex, age group, and educational level. 
+   * There are three types of categorical variables: binary, nominal, and ordinal variables 
 
 
 
