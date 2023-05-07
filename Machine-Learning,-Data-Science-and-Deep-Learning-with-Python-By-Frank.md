@@ -43,6 +43,8 @@ You can use conda or pip to install tensorflow, pydotplus
 * The mode is the number that occurs most often in a data set. 
 
 
+**Variance and Standard Deviation**
+
 
 
 
