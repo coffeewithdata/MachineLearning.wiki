@@ -27,5 +27,15 @@ You can use conda or pip to install tensorflow, pydotplus
 # Statics and probabilities 
 
 
+**Types Of Data :**
+1. Numerical
+   > Numerical data has two categories: discrete data and continuous data, where the latter is further classified into interval data and ratio data.
+1. Categorical 
+  > Categorical variables represent types of data which may be divided into groups. Examples of categorical variables are race, sex, age group, and educational level. 
+  > There are three types of categorical variables: binary, nominal, and ordinal variables 
+
+
+
+
 
 
