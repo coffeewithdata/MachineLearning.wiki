@@ -63,7 +63,7 @@ SD help to identify  outlier.
 
 
 
-## ** Probability density function (PDF) AND Probability mass function(PMF) **
+## Probability density function (PDF) AND Probability mass function(PMF)
 
 Probability density function is a function that provides the likelihood that the value of a random variable will fall between a certain range of values. [For More](https://www.cuemath.com/data/probability-density-function/)
 
