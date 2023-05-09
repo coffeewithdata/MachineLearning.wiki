@@ -70,8 +70,10 @@ Probability density function is a function that provides the likelihood that the
 Probability mass function can be defined as the probability that a discrete random variable will be exactly equal to some particular value.
 
 
+## python visualization libraries
 
+Matplotlib is a library in Python that enables users to generate visualizations like histograms, scatter plots, bar charts, pie charts and much more. 
 
-
+Seaborn is a visualization library that is built on top of Matplotlib. It provides data visualizations that are typically more aesthetic and statistically sophisticated.
 
 
