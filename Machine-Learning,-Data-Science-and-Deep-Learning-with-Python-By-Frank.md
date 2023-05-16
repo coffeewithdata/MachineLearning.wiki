@@ -85,5 +85,17 @@ For example, there is a positive correlation between height and weight. This mea
 
 Covariance is a measure of how two variables change together. It can be positive, negative, or zero. A positive covariance means that the variables tend to move in the same direction, while a negative covariance means that they tend to move in opposite directions. A zero covariance means that there is no relationship between the variables.
 
+## Conditional probability
 
+Conditional probability is a measure of the likelihood of an event occurring, given that another event has already occurred. It expresses the probability of an event A happening, given that event B has already occurred and is denoted as P(A|B), read as "the probability of A given B."
+
+The formula for conditional probability is:
+
+P(A|B) = P(A ∩ B) / P(B)
+
+where:
+
+P(A|B) represents the conditional probability of event A given event B,
+P(A ∩ B) denotes the probability of both events A and B occurring together (the intersection of A and B), and
+P(B) represents the probability of event B occurring.
 
