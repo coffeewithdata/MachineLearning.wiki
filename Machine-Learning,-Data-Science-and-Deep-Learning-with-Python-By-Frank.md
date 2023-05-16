@@ -76,4 +76,14 @@ Matplotlib is a library in Python that enables users to generate visualizations 
 
 Seaborn is a visualization library that is built on top of Matplotlib. It provides data visualizations that are typically more aesthetic and statistically sophisticated.
 
+## Correlation  and Covariance 
+
+Correlation is a statistical measure that indicates the extent to which two variables are related. A correlation of 1 indicates a perfect positive relationship, a correlation of -1 indicates a perfect negative relationship, and a correlation of 0 indicates no relationship at all.
+
+For example, there is a positive correlation between height and weight. This means that taller people tend to be heavier than shorter people. There is also a negative correlation between income and crime rate. This means that areas with higher incomes tend to have lower crime rates.
+
+
+Covariance is a measure of how two variables change together. It can be positive, negative, or zero. A positive covariance means that the variables tend to move in the same direction, while a negative covariance means that they tend to move in opposite directions. A zero covariance means that there is no relationship between the variables.
+
+
 
