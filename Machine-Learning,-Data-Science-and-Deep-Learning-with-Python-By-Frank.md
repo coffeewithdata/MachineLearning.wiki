@@ -99,3 +99,17 @@ P(A|B) represents the conditional probability of event A given event B,
 P(A ∩ B) denotes the probability of both events A and B occurring together (the intersection of A and B), and
 P(B) represents the probability of event B occurring.
 
+
+## Regression
+
+Regression is a statistical method that is used to analyze the relationship between a dependent variable and one or more independent variables. The dependent variable is the variable that is being predicted, and the independent variables are the variables that are used to predict the dependent variable.
+
+
+Here are some examples of how regression can be used:
+
+A company might use regression to predict sales for the next quarter based on past sales data and other factors such as the economy and the weather.
+A researcher might use regression to test the hypothesis that there is a causal relationship between smoking and lung cancer.
+
+
+
+
