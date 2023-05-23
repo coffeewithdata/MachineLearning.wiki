@@ -119,5 +119,16 @@ There are several types of regression analysis, including:
 1. Random Forest Regression:
 
 
+<p style="margin: 24px 0px; white-space: pre-wrap; word-break: break-word; color: rgb(31, 31, 31); font-family: &quot;Google Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Here is a table that summarizes the key differences between correlation and regression:</p><div class="horizontal-scroll-wrapper" style="overflow-x: scroll; color: rgb(31, 31, 31); font-family: &quot;Google Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+
+Feature | Correlation | Regression
+-- | -- | --
+Purpose | To measure the strength and direction of the relationship between two variables | To predict the value of one variable based on the value of another variable
+Measure | Correlation coefficient | Regression line
+Range | -1 to 1 | Slope and y-intercept
+Direction | Positive, negative, or no relationship | Positive or negative relationship
+Prediction | Not possible | Possible
+
+</div><p style="margin: 24px 0px; white-space: pre-wrap; word-break: break-word; color: rgb(31, 31, 31); font-family: &quot;Google Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></p>
 
 
