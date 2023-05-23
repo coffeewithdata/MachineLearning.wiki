@@ -111,5 +111,13 @@ A company might use regression to predict sales for the next quarter based on pa
 A researcher might use regression to test the hypothesis that there is a causal relationship between smoking and lung cancer.
 
 
+There are several types of regression analysis, including:
+
+1. Linear Regression
+1. Polynomial Regression
+1. Logistic Regression
+1. Random Forest Regression:
+
+
 
 
