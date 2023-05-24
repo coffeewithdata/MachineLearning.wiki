@@ -107,8 +107,11 @@ Regression is a statistical method that is used to analyze the relationship betw
 
 Here are some examples of how regression can be used:
 
-A company might use regression to predict sales for the next quarter based on past sales data and other factors such as the economy and the weather.
-A researcher might use regression to test the hypothesis that there is a causal relationship between smoking and lung cancer.
+> A company might use regression to predict sales for the next quarter based on past sales data and other factors such as the economy and the weather.
+
+> A researcher might use regression to test the hypothesis that there is a causal relationship between smoking and lung cancer.
+
+
 
 
 There are several types of regression analysis, including:
