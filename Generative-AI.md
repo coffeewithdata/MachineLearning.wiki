@@ -20,8 +20,8 @@ Large language models are machine learning models designed to process and analyz
 
 Similar or related words for placed near and non related place in distance. This will help to generate the best text output.
 
-Transformer Models : Its advance NLP models . It understand the context of the sentence .
+**Transformer Models :** Its advance NLP models . It understand the context of the sentence .
 
-
+** Semantic Search : **
  
 
