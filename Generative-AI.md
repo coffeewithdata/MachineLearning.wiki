@@ -22,6 +22,8 @@ Similar or related words for placed near and non related place in distance. This
 
 **Transformer Models :** Its advance NLP models . It understand the context of the sentence .
 
-** Semantic Search : **
+**Semantic Search **. 
+
+Demo [Link](https://colab.research.google.com/github/cohere-ai/notebooks/blob/main/notebooks/What_is_Semantic_Search.ipynb#scrollTo=agXt3qRK5N8o) 
  
 
