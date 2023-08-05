@@ -1,1 +1,0 @@
-# Generative AI - By Google
