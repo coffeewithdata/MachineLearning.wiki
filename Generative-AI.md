@@ -8,3 +8,20 @@ List of generative AI algorithms
 * GPT - For text Creation
 * DALL-E - For image creation
 * CodeX for code generation 
+
+
+Course link for CoHere : https://docs.cohere.com/docs/text-embeddings
+
+## What are Large Language Models?
+
+Large language models are machine learning models designed to process and analyze text. They are trained on massive amounts of data, and they learn the patterns in the language, allowing them to generate human-like responses to any query we give them.
+
+### Text Embeddings 
+
+Similar or related words for placed near and non related place in distance. This will help to generate the best text output.
+
+Transformer Models : Its advance NLP models . It understand the context of the sentence .
+
+
+ 
+
