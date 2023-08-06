@@ -1,8 +1,12 @@
 # Generative AI 
 
+ChatGPT: A new search engine which provides comprehensive problem solving solution  not just linked 
 
 ## Use Cases of Generative AI 
 
+1. Language translation
+1. voice prompt in  car or other devices
+ 
 
 Notes :
 
