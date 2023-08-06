@@ -1,6 +1,8 @@
 # Generative AI 
 
 
+## Use Cases of Generative AI 
+
 
 Notes :
 
