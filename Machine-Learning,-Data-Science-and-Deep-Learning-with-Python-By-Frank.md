@@ -144,3 +144,7 @@ Random forest algorithm creates decision trees on data samples and then gets the
 
 A "bucket of models" is an ensemble technique in which a model selection algorithm is used to choose the best model for each problem.
 
+
+## XGBoost
+
+XGBoost is a boosting algorithm that uses bagging, which trains multiple decision trees and then combines the results. It allows XGBoost to learn more quickly than other algorithms but also gives it an advantage in situations with many features to consider.
