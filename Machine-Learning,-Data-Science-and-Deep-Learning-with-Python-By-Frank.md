@@ -148,3 +148,8 @@ A "bucket of models" is an ensemble technique in which a model selection algorit
 ## XGBoost
 
 XGBoost is a boosting algorithm that uses bagging, which trains multiple decision trees and then combines the results. It allows XGBoost to learn more quickly than other algorithms but also gives it an advantage in situations with many features to consider.
+
+This algorithm can be used in java,scala,spark,Julia and Python.
+
+
+## SVM
