@@ -135,5 +135,10 @@ Prediction | Not possible | Possible
 </div><p style="margin: 24px 0px; white-space: pre-wrap; word-break: break-word; color: rgb(31, 31, 31); font-family: &quot;Google Sans&quot;, &quot;Helvetica Neue&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"></p>
 
 
+## Random forest (ensemble learning )
 
+Random forest is one of the sample algorithms  for ensemble learning
+Random forest algorithm creates decision trees on data samples and then gets the prediction from each of them and finally selects the best solution by means of voting
+
+A "bucket of models" is an ensemble technique in which a model selection algorithm is used to choose the best model for each problem.
 
