@@ -99,6 +99,8 @@ P(A|B) represents the conditional probability of event A given event B,
 P(A ∩ B) denotes the probability of both events A and B occurring together (the intersection of A and B), and
 P(B) represents the probability of event B occurring.
 
+# 3. Predictive modeling
+
 
 ## Regression
 
@@ -145,11 +147,11 @@ Random forest algorithm creates decision trees on data samples and then gets the
 A "bucket of models" is an ensemble technique in which a model selection algorithm is used to choose the best model for each problem.
 
 
-# 3. XGBoost
+## 3. XGBoost
 
 XGBoost is a boosting algorithm that uses bagging, which trains multiple decision trees and then combines the results. It allows XGBoost to learn more quickly than other algorithms but also gives it an advantage in situations with many features to consider.
 
 This algorithm can be used in java,scala,spark,Julia and Python.
 
 
-# 4. SVM
+## 4. SVM
