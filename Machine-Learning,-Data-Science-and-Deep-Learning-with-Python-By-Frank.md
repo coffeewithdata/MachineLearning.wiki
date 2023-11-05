@@ -104,6 +104,8 @@ P(B) represents the probability of event B occurring.
 Predictive modeling is a commonly used statistical technique to predict future behavior. Predictive modeling solutions are a form of data-mining technology that works by analyzing historical and current data and generating a model to help predict future outcomes.
 
 
+![Predictive models](https://github.com/coffeewithdata/MachineLearning/blob/main/predictiveAnalytics.png)
+
 ## Regression
 
 Regression is a statistical method that is used to analyze the relationship between a dependent variable and one or more independent variables. The dependent variable is the variable that is being predicted, and the independent variables are the variables that are used to predict the dependent variable.
