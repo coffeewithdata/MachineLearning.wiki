@@ -165,15 +165,16 @@ This algorithm can be used in java,scala,spark,Julia and Python.
 
 Recommendation systems are machine learning algorithms that predict a user's interests and suggest items they might like. They're like personalized shopping assistants that expertly guide you towards products, movies, music, or content that aligns with your tastes.
 
-Key elements:
+## Key elements:
 
-User data: Collects information about users' past behavior, preferences, demographics, and other relevant factors.
-Item data: Gathers details about items, including features, categories, and descriptions.
-Algorithm: Employs machine learning techniques to analyze patterns and make recommendations.
-Recommendations: Presents a list of suggested items to the user.
-Common types:
+* **User data:** Collects information about users' past behavior, preferences, demographics, and other relevant factors.
+* **Item data:** Gathers details about items, including features, categories, and descriptions.
+* **Algorithm: ** Employs machine learning techniques to analyze patterns and make recommendations.
+* **Recommendations:** Presents a list of suggested items to the user.
 
-Content-based filtering:
+## Common types:
+
+### Content-based filtering:
 
 Recommends items similar to those a user has liked in the past.
 Analyzes item features and builds a user profile based on preferences.
