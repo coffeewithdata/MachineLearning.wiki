@@ -159,3 +159,51 @@ This algorithm can be used in java,scala,spark,Julia and Python.
 
 
 ## 4. SVM
+
+# 4. Recommendation system
+
+
+Recommendation systems are machine learning algorithms that predict a user's interests and suggest items they might like. They're like personalized shopping assistants that expertly guide you towards products, movies, music, or content that aligns with your tastes.
+
+Key elements:
+
+User data: Collects information about users' past behavior, preferences, demographics, and other relevant factors.
+Item data: Gathers details about items, including features, categories, and descriptions.
+Algorithm: Employs machine learning techniques to analyze patterns and make recommendations.
+Recommendations: Presents a list of suggested items to the user.
+Common types:
+
+Content-based filtering:
+
+Recommends items similar to those a user has liked in the past.
+Analyzes item features and builds a user profile based on preferences.
+Example: Recommending books based on previously read genres.
+Image of Contentbased filtering recommendation system[Opens in a new window](https://www.geeksforgeeks.org/ml-content-based-recommender-system/)
+[www.geeksforgeeks.org](https://www.geeksforgeeks.org/ml-content-based-recommender-system/)
+Contentbased filtering recommendation system
+Collaborative filtering:
+
+Recommends items that similar users have liked.
+Identifies patterns in user behavior and makes predictions based on collective preferences.
+Example: Suggesting movies based on what other users with similar tastes have enjoyed.
+Image of Collaborative filtering recommendation system[Opens in a new window](https://medium.com/@ashmi_banerjee/understanding-collaborative-filtering-f1f496c673fd)
+[medium.com](https://medium.com/@ashmi_banerjee/understanding-collaborative-filtering-f1f496c673fd)
+Collaborative filtering recommendation system
+Hybrid systems:
+
+Combine content-based and collaborative filtering techniques for more comprehensive recommendations.
+Leverages strengths of both approaches to enhance accuracy and personalization.
+Example: Recommending music based on both personal listening history and popular artists among similar users.
+Image of Hybrid recommendation system[Opens in a new window](https://www.analyticsvidhya.com/blog/2022/03/a-comprehensive-guide-on-recommendation-engines-and-implementation/)
+[www.analyticsvidhya.com](https://www.analyticsvidhya.com/blog/2022/03/a-comprehensive-guide-on-recommendation-engines-and-implementation/)
+Hybrid recommendation system
+Popular applications:
+
+E-commerce (product recommendations)
+Video streaming services (movie/TV show suggestions)
+Music streaming platforms (song recommendations)
+Social media (friend/content suggestions)
+News and article feeds (personalized content)
+Search engines (personalized search results)
+Online advertising (targeted ads)
+Recommendation systems have become a crucial part of many online experiences, helping users discover relevant and engaging content while also benefiting businesses through increased engagement, sales, and customer satisfaction.
