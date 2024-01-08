@@ -174,23 +174,31 @@ Recommendation systems are machine learning algorithms that predict a user's int
 
 ## Common types:
 
-### Content-based filtering:
+### a. Content-based filtering:
 
-Recommends items similar to those a user has liked in the past.
-Analyzes item features and builds a user profile based on preferences.
-Example: Recommending books based on previously read genres.
-Image of Contentbased filtering recommendation system[Opens in a new window](https://www.geeksforgeeks.org/ml-content-based-recommender-system/)
-[www.geeksforgeeks.org](https://www.geeksforgeeks.org/ml-content-based-recommender-system/)
-Contentbased filtering recommendation system
-Collaborative filtering:
+* Recommends items similar to those a user has liked in the past.
+* Analyzes item features and builds a user profile based on preferences.
+* Example: Recommending books based on previously read genres.
 
-Recommends items that similar users have liked.
-Identifies patterns in user behavior and makes predictions based on collective preferences.
-Example: Suggesting movies based on what other users with similar tastes have enjoyed.
-Image of Collaborative filtering recommendation system[Opens in a new window](https://medium.com/@ashmi_banerjee/understanding-collaborative-filtering-f1f496c673fd)
-[medium.com](https://medium.com/@ashmi_banerjee/understanding-collaborative-filtering-f1f496c673fd)
-Collaborative filtering recommendation system
-Hybrid systems:
+[More Info ](https://www.geeksforgeeks.org/ml-content-based-recommender-system/)
+
+**Algorithm :**
+
+* User-based collaborative filtering (UBCF): Recommends items that similar users have liked.
+* Item-based collaborative filtering (IBCF): Recommends items similar to those the user has liked in the past.
+* Matrix factorization techniques (e.g., SVD, SVD++): Decompose the user-item interaction matrix into latent factors to model user preferences and item characteristics.
+
+
+### b.Collaborative filtering:
+
+* Recommends items that similar **users** have liked.
+* Identifies patterns in user behavior and makes predictions based on collective preferences.
+* Example: Suggesting movies based on what other users with similar tastes have enjoyed.
+
+[ More info ](https://medium.com/@ashmi_banerjee/understanding-collaborative-filtering-f1f496c673fd)
+
+
+### c.Hybrid systems:
 
 Combine content-based and collaborative filtering techniques for more comprehensive recommendations.
 Leverages strengths of both approaches to enhance accuracy and personalization.
