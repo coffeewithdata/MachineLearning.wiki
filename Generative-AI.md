@@ -5,6 +5,7 @@
 
 Great intro about Large Language Model Course [Link](https://github.com/mlabonne/llm-course )
 
+Stock recommendation with generative AI  and chatgpt4  [Link](https://github.com/joaomdmoura/crewAI-examples/tree/main/stock_analysis)
 
 
 
