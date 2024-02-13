@@ -1,5 +1,10 @@
 # Generative AI 
 
+Great Reference Link for Generative AI 
+
+https://github.com/mlabonne/llm-course 
+
+
 ChatGPT: A new search engine which provides comprehensive problem solving solution  not just linked 
 
 ## Use Cases of Generative AI 
