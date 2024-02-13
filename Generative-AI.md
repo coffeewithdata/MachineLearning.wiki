@@ -3,11 +3,17 @@
 ## Great Reference Link for Generative AI 
 
 
-Great intro about Large Language Model Course [Link](https://github.com/mlabonne/llm-course )
+1. Great intro about Large Language Model Course [Link](https://github.com/mlabonne/llm-course )
 
-Stock recommendation with generative AI  and chatgpt4  [Link](https://github.com/joaomdmoura/crewAI-examples/tree/main/stock_analysis)
+2. Stock recommendation with generative AI  and chatgpt4  [Link](https://github.com/joaomdmoura/crewAI-examples/tree/main/stock_analysis)
 
+3. Microsoft  generative ai [Link](https://github.com/microsoft/generative-ai-for-beginners)
 
+4. Generative AI  resource collection [Link](https://github.com/filipecalegario/awesome-generative-ai)
+
+5. Roadmap To Learn Generative AI In 2024 [Link](https://github.com/krishnaik06/Roadmap-To-Learn-Generative-AI-In-2024?tab=readme-ov-file)
+
+6.  Google generative AI [Link](https://github.com/google/generative-ai-docs)
 
 ChatGPT: A new search engine which provides comprehensive problem solving solution  not just linked 
 
