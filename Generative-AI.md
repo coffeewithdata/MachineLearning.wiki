@@ -1,8 +1,11 @@
 # Generative AI 
 
-Great Reference Link for Generative AI 
+## Great Reference Link for Generative AI 
 
-https://github.com/mlabonne/llm-course 
+
+Great intro about Large Language Model Course [Link](https://github.com/mlabonne/llm-course )
+
+
 
 
 ChatGPT: A new search engine which provides comprehensive problem solving solution  not just linked 
