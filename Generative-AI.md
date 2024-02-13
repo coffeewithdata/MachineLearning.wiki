@@ -14,6 +14,7 @@
 5. Roadmap To Learn Generative AI In 2024 [Link](https://github.com/krishnaik06/Roadmap-To-Learn-Generative-AI-In-2024?tab=readme-ov-file)
 
 6.  Google generative AI [Link](https://github.com/google/generative-ai-docs)
+7. Great collection of  AI tools for different domain like stock market ,etc [Link](https://github.com/ai-collection/ai-collection/blob/main/FULL_README.md)
 
 ChatGPT: A new search engine which provides comprehensive problem solving solution  not just linked 
 
