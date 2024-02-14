@@ -7,6 +7,9 @@ https://www.kaggle.com/code/jainpooja/banking-project-term-deposit-prediction-mo
 
 https://medium.com/@mail4sameera/bank-marketing-term-deposit-prediction-modelexploratory-data-analysis-a10df946b190# 
 
+
+
+
 ## 2. Product Recommendation System for e-commerce 
 
 A powerful recommendation system can transform your website experience, leading to happier shoppers and improved business growth. My design follows a new customer's journey, guiding them from their first visit to loyal repeat purchases. It's divided into three parts tailored to your business context:
