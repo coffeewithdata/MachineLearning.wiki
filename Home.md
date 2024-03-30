@@ -38,6 +38,8 @@ In summary:
 Ultimately, the choice between supervised and unsupervised learning hinges on your dataset and objectives. If you possess labeled data and seek clear prediction goals, supervised learning is a suitable approach. Conversely, if your data lacks labels and you aim to reveal latent insights, unsupervised learning offers an exploratory avenue.
 
 
+For [More](https://www.geeksforgeeks.org/supervised-unsupervised-learning/)
+
 
 ![ML algorithms ](https://raw.githubusercontent.com/coffeewithdata/MachineLearning/main/MLCourse/img/ML_algorithms.webp)
 
