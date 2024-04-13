@@ -1,7 +1,7 @@
 # Welcome to the Machine # Learning
 
 
-
+https://www.geeksforgeeks.org/machine-learning/?ref=shm 
 
 
 
@@ -43,4 +43,8 @@ For [More](https://www.geeksforgeeks.org/supervised-unsupervised-learning/)
 
 ![ML algorithms ](https://raw.githubusercontent.com/coffeewithdata/MachineLearning/main/MLCourse/img/ML_algorithms.webp)
 
+
+
+supervised learning - classification 
+supervised learning - regression
 
